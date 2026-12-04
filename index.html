@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>周末探索小测</title>
+  <link rel="icon" href="./weekend.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./quiz.js"></script>
+</head>
+<body>
+  <header><div>周末探索小测</div></header>
+  <main>
+    <section id="home" class="card hero" aria-labelledby="home-title">
+      <img src="./weekend.png" alt="" width="760" height="490">
+      <div>
+        <h1 id="home-title" tabindex="-1">空出半天，你去哪儿？</h1>
+        <p>从四个周末小场景里选出你最想做的事，看看哪种探索方式得分最高。</p>
+        <button id="start" class="primary" disabled>开始测试</button>
+        <noscript><p>请启用 JavaScript 后刷新页面。</p></noscript>
+      </div>
+    </section>
+    <section id="question" class="card" hidden aria-labelledby="question-title">
+      <div class="progress-label"><span id="position"></span><span id="completion"></span></div>
+      <progress id="progress" aria-label="答题进度"></progress>
+      <h1 id="question-title" tabindex="-1"></h1>
+      <div id="choices" class="choices" role="group" aria-labelledby="question-title"></div>
+      <p id="feedback" role="status"></p>
+      <nav class="actions" aria-label="答题导航">
+        <button id="previous">上一题</button>
+        <button id="next" class="primary">下一题</button>
+      </nav>
+    </section>
+    <section id="result" class="card" hidden aria-labelledby="result-title">
+      <p class="result-label">这次的探索方式</p>
+      <h1 id="result-title" tabindex="-1"></h1>
+      <p id="result-description"></p>
+      <ul id="scores" class="scores" aria-label="各类型得分"></ul>
+      <p>每次选择给对应类型加 1 分。并列时按「到处看看、亲手试试、一起体验」的顺序取第一名。</p>
+      <div class="actions">
+        <button id="review">返回答题</button>
+        <button id="restart" class="primary">重新测试</button>
+      </div>
+    </section>
+  </main>
+  <footer>非商业技术演示。结果供娱乐参考。答案仅在当前页面计算，刷新后清空。</footer>
+</body>
+</html>
